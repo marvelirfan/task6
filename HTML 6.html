@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* Element Selector */
+        body {
+            background-color: #f4f6f8;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #mainTitle {
+            color: darkblue;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        /* Class Selector */
+        .content {
+            color: #333333;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Class Selector for highlight */
+        .highlight {
+            color: white;
+            background-color: teal;
+            padding: 5px;
+        }
+
+        /* Element + Class Selector */
+        p.note {
+            color: crimson;
+            font-style: italic;
+        }
+
+        /* Hover Selector */
+        a:hover {
+            color: orange;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="mainTitle">Welcome to CSS Styling</h1>
+
+    <p class="content">
+        CSS allows you to style web pages using colors, fonts, and layouts.
+    </p>
+
+    <p class="content highlight">
+        This paragraph uses a class selector with background color.
+    </p>
+
+    <p class="note">
+        This is an important note styled using element + class selector.
+    </p>
+
+    <a href="#">Hover over this link</a>
+
+</body>
+</html>
